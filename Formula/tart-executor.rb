@@ -1,8 +1,8 @@
 class TartExecutor < Formula
   desc "Tart executor for github"
   homepage "https://github.com/bludesign/tart-executor"
-  url "https://github.com/bludesign/tart-executor/releases/download/v0.23.70/tart-executor.zip"
-  sha256 "53b74ec1ecc9df7d16416d19432fe30fd94f7473394cc0e062370007cc397c27"
+  url "https://github.com/bludesign/tart-executor/releases/download/v0.23.72/tart-executor.zip"
+  sha256 "90c5d0a31f37f81f5ebacb1ccc343b8e5e2ef9de9c1282fe19472b2096326740"
   license "MIT"
 
   def install
