@@ -1,8 +1,8 @@
 class TartRouter < Formula
   desc "Tart router for github"
   homepage "https://github.com/bludesign/tart-executor"
-  url "https://github.com/bludesign/tart-executor/releases/download/v0.23.70/tart-router.zip"
-  sha256 "c99f8767158dc18a99076cffc4215081613eb811f3aceb0d3c603bd2e266b8b5"
+  url "https://github.com/bludesign/tart-executor/releases/download/v0.23.72/tart-router.zip"
+  sha256 "f9dbec23162a44017800a57c79f16c1dd8dae8c6a3364ef89bc616cec1e65530"
   license "MIT"
 
   def install
